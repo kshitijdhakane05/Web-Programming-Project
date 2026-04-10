@@ -1,0 +1,84 @@
+body {
+    background-image: url('https://images.unsplash.com/photo-1511735643442-503bb3bd348a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3JvcHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0px;
+}
+       .navbar {
+    background-color: #ACE88E;
+  margin: 0;
+   padding: 5px 20px;
+  display: flex;                
+  justify-content: space-between;
+  align-items: center;          
+  height: 60px;
+        }
+        .logo img {
+  height: 50px; 
+  width: auto;    
+  margin: 0;        
+}
+.navbar a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: black;
+    transition: 0.2s;
+}
+
+.navbar a:hover {
+    background-color: #66bb6a;
+    border-radius: 10px;
+    padding: 10px;
+}
+[href] {
+    color: white;
+}
+
+.r {
+    color: white;
+}
+
+#fin {
+    background-color: azure;
+    box-shadow: 2px 2px 2px 2px grey;
+    margin: 25px auto;
+    width: 60%;
+    border-radius: 10px;
+    padding: 100px;
+    ;
+    margin-bottom: 50px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    border: 5px solid black;
+}
+
+.but {
+    margin: 70px;
+    border-radius: 10px;
+    width: 25%;
+    padding: 20px;
+    border: 5px solid black;
+}
+
+.but:hover {
+    background-color: black;
+    color: white;
+}
+
+.subbox1,
+.subbox2 {
+    width: 40%;
+    box-shadow: 3px 3px 3px 3px grey;
+    border: 3px solid black;
+    display: inline-block;
+    margin: 20px;
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 10px;
+    background-color: white;
+    height: 150px;
+}
+
+hr {
+    border: 1.5px solid black;
+}

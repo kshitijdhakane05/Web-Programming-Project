@@ -1,0 +1,123 @@
+body {
+ background-image:url('https://images.unsplash.com/photo-1511735643442-503bb3bd348a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3JvcHxlbnwwfHwwfHx8MA%3D%3D');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            margin:0px;
+}
+           .navbar {
+    background-color: #ACE88E;
+  margin: 0;
+   padding: 5px 20px;
+  display: flex;                
+  justify-content: space-between;
+  align-items: center;          
+  height: 60px;
+        }
+        .logo img {
+  height: 50px; 
+  width: auto;    
+  margin: 0;        
+}
+.navbar a{
+              text-decoration: none; 
+               margin: 0 15px;
+               color:black;
+               transition:0.2s;
+        }
+.navbar a:hover{
+             background-color: #66bb6a;     
+  border-radius: 10px;
+  padding:10px;
+}
+form {
+    border: 5px solid black;
+    padding: 20px 50px 50px 50px;
+    margin: 150px auto;
+    width: 40%;
+    border-radius: 10px;
+    background-color: azure;
+    opacity: 90%;
+    text-align: center;
+}
+
+#help {
+    width: 100px;
+    padding: 50px;
+    margin: 0px;
+}
+
+[href] {
+    color: white;
+}
+
+.r {
+    color: white;
+}
+
+#nbar {
+    margin: 0px;
+    background-color: black;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+}
+
+button {
+    padding: 6px;
+    width: 15%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+#faq {
+    border: 5px solid black;
+    padding: 20px 50px 50px 50px;
+    margin: 150px auto;
+    width: 40%;
+    border-radius: 10px;
+    background-color: azure;
+    opacity: 90%;
+    text-align: center;
+}
+
+.faq1 {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq-question:hover {
+    background-color: #f2f2f2;
+}
+
+.toggle {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px 12px;
+    border-top: 1px solid #ccc;
+    color: #555;
+}

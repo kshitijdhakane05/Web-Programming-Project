@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="help.css">
+    <title>Help</title>
+     <nav class="navbar">
+        <div class="logo">
+   <img src="yieldify-logo.png" alt="Yieldify Logo">
+  </div>
+  <div class="links">
+    <a href="mainpage.html">Home</a>
+     <a href="login.html" class="login">Login</a>
+     <a href="help.html">Help</a>
+  </div>
+</nav>
+</head>
+<body>
+    <form>
+        <h1>How can we help you?</h1>
+        <textarea id="query" rows="5" cols="40" maxlength="500" placeholder="Enter your query here" required></textarea> 
+        <div id="errorMsg"></div>
+        <br>
+        <button type="submit">Submit</button> 
+        <button type="button" id="clr">Clear</button> 
+    </form>
+
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq1">
+            <div class="faq-question">
+                <span>How do I search for a crop</span>
+                <span class="toggle">+</span>
+            </div>
+            <p class="faq-answer">From the "Crop Details Form" page, fill atleast one of the given criteria and the list of matching crops shall be displayed.</p>
+        </div>
+
+        <div class="faq1">
+            <div class="faq-question">
+                <span>Where can I find a list of all available crops?</span>
+                <span class="toggle">+</span>
+            </div>
+            <p class="faq-answer">After clicking "Get Started", an option to view a list of all available crops will be presented.</p>
+        </div>
+
+        <div class="faq1">
+            <div class="faq-question">
+                <span>How long does it take to get a response?</span>
+                <span class="toggle">+</span>
+            </div>
+            <p class="faq-answer">We usually respond within 24–48 hours.</p>
+        </div>
+
+        <div class="faq1">
+            <div class="faq-question">
+                <span>Can I edit my submitted query?</span>
+                <span class="toggle">+</span>
+            </div>
+            <p class="faq-answer">No, but you can submit a new query with updated details.</p>
+        </div>
+    </section>
+
+
+    <script>
+        const faqQuestions = document.querySelectorAll(".faq-question");
+        faqQuestions.forEach(q => {
+            q.addEventListener("click", () => {
+                const answer = q.nextElementSibling;
+                const symbol = q.querySelector(".toggle");
+
+                if (answer.style.display === "block") {
+                    answer.style.display = "none";
+                    symbol.textContent = "+";
+                } else {
+                    answer.style.display = "block";
+                    symbol.textContent = "−";
+                }
+            });
+        });
+            const form = document.querySelector("form");
+    const textarea = document.getElementById("query");
+    const clearBtn = document.getElementById("clr");
+    const errorMsg = document.getElementById("errorMsg");
+
+    form.addEventListener("submit", function(event){ 
+        event.preventDefault();
+
+        let text = textarea.value.trim();
+
+        if (text === "") {
+            errorMsg.style.color = "red";
+            errorMsg.textContent = "Feedback cannot be empty";
+            return;
+        }
+
+        if (text.length < 20) {
+            errorMsg.style.color = "red";
+            errorMsg.textContent = "Feedback must contain at least 20 characters";
+            return;
+        }
+
+        errorMsg.style.color = "green";
+        errorMsg.textContent = "Feedback submitted successfully";
+    });
+
+    clearBtn.addEventListener("click", function () {
+        textarea.value = "";
+        errorMsg.textContent = "";
+        textarea.focus();
+    });
+    </script>
+</body>
+</html>

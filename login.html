@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Yield Prediction System Form</title>
+      <nav class="navbar">
+         <div class="logo">
+   <img src="yieldify-logo.png" alt="Yieldify Logo">
+  </div>
+  <div class="links">
+    <a href="mainpage.html">Home</a>
+    <a href="help.html">Help</a>
+  </div>
+</nav>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+        <form align="center">
+             <h1 id="heading">Login</h1>
+      Username:<input type="text" id="username" placeholder="Enter your username" > <br><br>
+      Password:<input type="password" id="password" placeholder="Enter your password"><br><br> <hr><br>
+      <div id="sub2" align="center"><button id="sub" onclick="goToNextPage()"><b>Submit</b></button></div>
+      </form>
+<script>
+function goToNextPage()
+{
+    event.preventDefault();
+    let user = document.getElementById("username").value;
+  let pass = document.getElementById("password").value;
+
+
+  if (user == "") {
+    alert("Username cannot be empty");
+    return;
+  }
+  if (pass.length < 6) {
+    alert("Password must be at least 6 characters");
+    return;
+  }
+  if(user==="Webadmin123")
+  {
+    if(pass==="Password")
+  {
+    alert("Logged in successfully");
+  window.location.href = "selection page.html";
+  }
+  else{
+    alert("Oops! Your Password is incorrect");
+  }
+  }
+  else{
+    alert("Invalid Username entered. Please enter a valid one");
+  }
+}
+</script>
+</body>
+</html>

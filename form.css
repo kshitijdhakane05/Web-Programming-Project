@@ -1,0 +1,87 @@
+ body
+        {
+             background-image:url('https://images.unsplash.com/photo-1511735643442-503bb3bd348a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3JvcHxlbnwwfHwwfHx8MA%3D%3D');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            margin:0px;
+        }
+              .navbar {
+    background-color: #ACE88E;
+  margin: 0;
+   padding: 5px 20px;
+  display: flex;                
+  justify-content: space-between;
+  align-items: center;          
+  height: 60px;
+        }
+        .logo img {
+  height: 50px; 
+  width: auto;    
+  margin: 0;        
+}
+        .navbar a{
+            text-decoration: none; 
+            margin: 0 15px;
+            color:black;
+            transition:0.2s;
+        }
+        .navbar a:hover{
+             background-color: #66bb6a;     
+             border-radius: 10px;
+             padding:10px;
+        }
+        form
+        {
+            border: 5px solid black;
+            padding: 20px 50px 50px 50px;
+            margin: 150px auto;
+            width: 40%;
+            border-radius: 10px;
+            background-color: azure;
+            opacity: 85%;
+            
+        }
+        #att
+        {
+            display: inline-block;
+            width: 200px;
+        }
+        #heading
+        {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        #sub
+        {
+            padding: 7px;
+            width: 20%;
+            border-radius: 10px;
+        }
+        button:hover
+        {
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        #nbar
+        {
+            margin:0px;
+            background-color:black;
+            padding:25px;
+        }
+        #help
+        {
+            width:100px;
+            padding:50px;
+            margin:0px;
+        }
+        [href]
+        {
+            color:white;
+        }
+        .r
+        {
+            color:white;
+        }
